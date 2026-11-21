@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Text Tools</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 750px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #f4f6f8;
+    }
+
+    textarea {
+      width: 100%;
+      height: 180px;
+      padding: 12px;
+      box-sizing: border-box;
+      font-size: 16px;
+    }
+
+    button {
+      margin: 6px 3px;
+      padding: 10px 14px;
+      cursor: pointer;
+    }
+
+    .result {
+      background: white;
+      padding: 15px;
+      margin-top: 15px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Useful Text Tools</h1>
+  <p>Analyze and transform your text easily.</p>
+
+  <textarea id="text" placeholder="Enter your text here..."></textarea>
+
+  <div>
+    <button onclick="countWords()">Count Words</button>
+    <button onclick="countCharacters()">Count Characters</button>
+    <button onclick="toUpper()">UPPERCASE</button>
+    <button onclick="toLower()">lowercase</button>
+    <button onclick="cleanText()">Remove Extra Spaces</button>
+  </div>
+
+  <div class="result">
+    <h3>Results</h3>
+    <p id="output">Your results will appear here.</p>
+  </div>
+
+  <script>
+    const text = document.getElementById("text");
+    const output = document.getElementById("output");
+
+    function countWords() {
+      const value = text.value.trim();
+      const count = value ? value.split(/\s+/).length : 0;
+      output.textContent = "Word Count: " + count;
+    }
+
+    function countCharacters() {
+      output.textContent =
+        "Character Count: " + text.value.length;
+    }
+
+    function toUpper() {
+      text.value = text.value.toUpperCase();
+      output.textContent = "Text converted to uppercase.";
+    }
+
+    function toLower() {
+      text.value = text.value.toLowerCase();
+      output.textContent = "Text converted to lowercase.";
+    }
+
+    function cleanText() {
+      text.value = text.value.trim().replace(/\s+/g, " ");
+      output.textContent = "Extra spaces removed.";
+    }
+  </script>
+
+</body>
+</html>
