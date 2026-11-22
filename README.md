@@ -1,24 +1,9 @@
-
 # Useful Web Tools
 
-A collection of small and practical browser-based utilities.
+A project focused on useful web utilities.
 
-## Available Tools
-- Text Counter
-- Case Converter
-- URL Encoder
-- JSON Formatter
+## Purpose
+Explore practical tools for everyday web tasks.
 
-## Technologies
-- HTML
-- CSS
-- JavaScript
-
-## Project Goals
-Build useful browser tools with a simple interface.
-
-## Future Improvements
-- Add more utilities
-- Improve responsive design
-- Add input validation
-  
+## Getting Started
+Review the available files to explore the tools.
