@@ -1,9 +1,17 @@
-# Useful Web Tools
+## Tool Usage Guide
 
-A project focused on useful web utilities.
+Each tool should provide a simple and accessible interface.
 
-## Purpose
-Explore practical tools for everyday web tasks.
+### General Guidelines
 
-## Getting Started
-Review the available files to explore the tools.
+- Read the instructions before using a tool.
+- Enter valid information in the input fields.
+- Review the generated results.
+- Copy or save results when supported.
+
+### Design Principles
+
+- Keep interfaces simple.
+- Provide clear instructions.
+- Display useful error messages.
+- Support common screen sizes.
