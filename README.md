@@ -15,3 +15,12 @@ Each tool should provide a simple and accessible interface.
 - Provide clear instructions.
 - Display useful error messages.
 - Support common screen sizes.
+## Manual Testing Checklist
+
+- [ ] Open each available utility and identify its main input.
+- [ ] Test a normal input and review the result.
+- [ ] Test an empty or invalid input and record any problems.
+
+### Test Notes
+
+Record the observed result and any reproducible issue after running the tests.
